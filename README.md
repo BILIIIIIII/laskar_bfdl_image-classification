@@ -2,13 +2,7 @@
 
 Proyek ini adalah bagian dari submission kelas "Belajar Pengembangan Machine Learning" di Dicoding. Tujuannya adalah membangun model klasifikasi gambar menggunakan Convolutional Neural Network (CNN) untuk mengenali gambar *hand sign* dari American Sign Language (ASL).
 
-- **Nama:** ABIL KHAIRI
-- **Email:** <abil.internship@gmail.com>
-- **ID Dicoding:** khairiabill
-
----
-
-## 📚 Table of Contents
+## Table of Contents
 
 1. [Project Identification](#1-project-identification)
 2. [Architecture Overview](#2-architecture-overview)
@@ -64,7 +58,7 @@ Grafik akurasi dan loss menunjukkan bahwa model belajar dengan baik tanpa mengal
 
 ### Struktur Direktori
 
-```text
+```xml
 .
 |-- README.md
 |-- BFDL_Image_Classification_Abil_Khairi.ipynb   # Notebook eksplorasi & submission asli
@@ -80,17 +74,17 @@ Grafik akurasi dan loss menunjukkan bahwa model belajar dengan baik tanpa mengal
 
 ```mermaid
 graph TD
-    A[Sign Language MNIST CSV] --> B[kagglehub download]
-    B --> C[parse_data_from_input]
-    C --> D[Cache (.npz)]
-    D --> E[train_test_split 80/10/10]
+    A["Sign Language MNIST CSV"] --> B["kagglehub download"]
+    B --> C["parse_data_from_input"]
+    C --> D["Cache (.npz)"]
+    D --> E["train_test_split 80/10/10"]
     E --> F[ImageDataGenerator]
-    F --> G[Sequential CNN Training]
-    G --> H[Evaluation + Reports]
-    G --> I[model.h5]
-    I --> J[SavedModel]
-    I --> K[TF-Lite Export]
-    I --> L[TFJS Export]
+    F --> G["Sequential CNN Training"]
+    G --> H["Evaluation + Reports"]
+    G --> I["model.h5"]
+    I --> J["SavedModel"]
+    I --> K["TF-Lite Export"]
+    I --> L["TFJS Export"]
 ```
 
 ### Ringkasan API (N/A)
